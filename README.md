@@ -33,8 +33,8 @@ are marked `noPublicProfile` rather than padded out.
 ## Running it
 
 ```bash
-npm install
-npm run dev
+bun install
+bun run dev
 ```
 
 Next.js 16 (App Router), React 19, Tailwind v4. No database and no API: the
